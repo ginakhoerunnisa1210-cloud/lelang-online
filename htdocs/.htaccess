@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^room/[A-Za-z0-9_-]+$ index.html [L]
+<Files "config.php">
+  Require all denied
+</Files>

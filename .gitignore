@@ -1,0 +1,43 @@
+
+# Konfigurasi database dan kredensial
+config.php
+.env
+.env.*
+htdocs/config.php
+!htdocs/config.example.php
+htdocs/config.local.php
+**/config.local.php
+**/*.env
+**/*.pem
+**/*.key
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/__pycache__/
+**/*.py[cod]
+uploads/*
+!uploads/.gitkeep
+!htdocs/uploads/.gitkeep
+
+# File upload pengguna
+uploads/*
+!uploads/.gitkeep
+
+# File log dan cache
+*.log
+cache/
+tmp/
+
+# Backup dan file sementara
+*.bak
+*.old
+*.tmp
+*.zip
+*.rar
+
+# Dependency dan editor
+/vendor/
+/node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
